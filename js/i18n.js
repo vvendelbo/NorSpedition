@@ -169,7 +169,7 @@
       "form.subject": "Tilbudsforespørgsel",
       "form.dateNotSet": "dato ikke angivet",
 
-      "footer.subtitle": "Vi hedder NOR Spedition, fordi vi er forankret i Nordjylland — og fordi vi er Weirdly Passionate About Pallets — med ordentlighed, struktur og aftaler der holder.",
+      "footer.subtitle": "Vi hedder NOR Spedition, fordi vi er forankret i Nordjylland — og fordi vi er Weirdly Passionate About Pallets, med ordentlighed, struktur og aftaler der holder.",
       "footer.top": "Til toppen",
       "footer.transport": "Transportformer",
       "footer.admin": "Admin",
@@ -414,7 +414,7 @@
       "form.subject": "Quote enquiry",
       "form.dateNotSet": "date not specified",
 
-      "footer.subtitle": "We are called NOR Spedition because we are rooted in North Jutland — and because we are Weirdly Passionate About Pallets — with integrity, structure and agreements that last.",
+      "footer.subtitle": "We are called NOR Spedition because we are rooted in North Jutland — and because we are Weirdly Passionate About Pallets, with integrity, structure and agreements that last.",
       "footer.top": "Back to top",
       "footer.transport": "Transport modes",
       "footer.admin": "Admin",
