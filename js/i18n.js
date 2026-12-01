@@ -5,7 +5,7 @@
   const STRINGS = {
     da: {
       "meta.title": "NOR Spedition — Spedition & logistik",
-      "meta.description": "Spedition og logistik med klare aftaler og tæt opfølgning — road, sea, air og rail.",
+      "meta.description": "Weirdly Passionate About Pallets — spedition og logistik med klare aftaler og tæt opfølgning på tværs af road, sea, air og rail.",
       "meta.title.transport": "NOR Spedition — Transportformer",
       "meta.description.transport": "Et overblik over NOR Speditions transportformer.",
       "meta.title.contact": "NOR Spedition — Kontakt",
@@ -46,8 +46,6 @@
       "nav.rail": "Jernbane",
       "nav.news": "Nyheder",
       "nav.who": "Hvem er vi",
-
-      "hero.kicker": "Spedition & logistik",
       "hero.title": "Aftaler <em>der holder.</em>",
       "hero.lead": "Forudsigelighed, transparens og stærke partnerskaber — på tværs af landevej, sø, luft og rail.",
       "hero.contact": "Kontakt os",
@@ -248,7 +246,7 @@
     },
     en: {
       "meta.title": "NOR Spedition — Freight forwarding & logistics",
-      "meta.description": "Freight forwarding and logistics with clear agreements and close follow-up — road, sea, air and rail.",
+      "meta.description": "Weirdly Passionate About Pallets — freight forwarding and logistics with clear agreements and close follow-up across road, sea, air and rail.",
       "meta.title.transport": "NOR Spedition — Transport modes",
       "meta.description.transport": "An overview of NOR Spedition's transport modes.",
       "meta.title.contact": "NOR Spedition — Contact",
@@ -289,8 +287,6 @@
       "nav.rail": "Rail freight",
       "nav.news": "News",
       "nav.who": "About us",
-
-      "hero.kicker": "Freight forwarding & logistics",
       "hero.title": "Agreements <em>that last.</em>",
       "hero.lead": "Predictability, transparency and strong partnerships — across road, sea, air and rail.",
       "hero.contact": "Contact us",
@@ -521,6 +517,12 @@
     if (meta.title) document.title = resolveKey(meta.title);
     const desc = document.querySelector('meta[name="description"]');
     if (desc && meta.description) desc.setAttribute("content", resolveKey(meta.description));
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", "NOR Spedition — Weirdly Passionate About Pallets");
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc && meta.description) ogDesc.setAttribute("content", resolveKey(meta.description));
+    const ogLocale = document.querySelector('meta[property="og:locale"]');
+    if (ogLocale) ogLocale.setAttribute("content", currentLang === "en" ? "en_GB" : "da_DK");
   }
 
   function applyDom() {

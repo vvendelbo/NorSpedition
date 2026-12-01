@@ -1799,6 +1799,14 @@ h2 em,
 }
 
 /* Footer — CVR line */
+.footer-motto {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .footer-cvr {
   margin: 0.75rem 0 0;
   font-size: 0.8rem;
